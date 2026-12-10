@@ -1,91 +1,98 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:020617&height=200&section=header&text=VolatusLab&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Ecosystem%20Architecture%20%7C%20AI-Native%20Development%20%7C%20OSINT&descSize=16&descAlignY=58&descColor=94a3b8" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:071A33,50:0B4F9C,100:0EA5E9&height=210&section=header&text=VolatusLab&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=ORQUESTRANDO%20A%20INTELIG%C3%8ANCIA%2C%20ACELERANDO%20O%20FUTURO&descSize=16&descAlignY=58&descColor=DBEAFE" width="100%" />
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=94A3B8&center=true&vCenter=true&width=700&lines=Building+the+VolatusLab+software+ecosystem.;OSINT+%26+Public+Safety+intelligence.;AI-Native+development+and+automation.;Bitcoin,+Utilities+%26+Drone+Imaging." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1200&color=60A5FA&center=true&vCenter=true&width=760&lines=Software+pensado+para+resolver%2C+n%C3%A3o+para+complicar.;Sistemas%2C+plataformas+SaaS+e+aplicativos.;Automa%C3%A7%C3%A3o%2C+integra%C3%A7%C3%B5es+e+intelig%C3%AAncia+artificial.;Engenharia+aplicada+a+problemas+reais." alt="Software, plataformas SaaS, aplicativos e automação" />
 </a>
 
-<br/>
+<br />
+
+[Site oficial](https://volatuslab.com) · [Instagram da VolatusLab](https://instagram.com/VolatusLab) · [Instagram de Leandro](https://instagram.com/leandromoreira.ai)
 
 </div>
 
 ---
 
-## :: Mission Control
+## Sobre
 
-O **VolatusLab** é um ecossistema de software focado em aplicações AI-native, inteligência policial (OSINT) e ferramentas de utilidade pública e financeira. A arquitetura dos projetos prioriza o desenvolvimento de agentes autônomos, plataformas táticas (offline-first) e sistemas escaláveis de alta performance, projetados e mantidos por [Leandro Moreira](https://github.com/leandro-moreira).
+A **VolatusLab** é o ecossistema de projetos de software e soluções digitais fundado por **Leandro Moreira**. O trabalho reúne concepção e desenvolvimento de sites, sistemas web, plataformas SaaS e aplicativos, com aplicações em gestão, educação, comércio, mobilidade, finanças e automação.
 
-**Site:** [volatuslab.com](https://volatuslab.com)
+Leandro é **fundador da VolatusLab** e **membro fundador da Codex Society**, comunidade de engenharia dedicada à preservação e aplicação prática do conhecimento em software, automação, inteligência artificial e infraestrutura.
 
----
+> **Orquestrando a Inteligência, acelerando o futuro.**
+>
+> Software pensado para resolver, não para complicar.
 
-## :: Repository Map
-
-A topologia atual do ecossistema e a divisão estrutural dos repositórios:
-
-```text
-VolatusLab
-├── Intelligence & OSINT
-│   ├── mike-papa        (BNMP / Monitoramento de Mandados)
-│   ├── codice-intel     (Plataforma de Inteligência)
-│   ├── Wanted           (Frontend Público de Mandados)
-│   └── DataJudAi        (Exploração de Dados Judiciais)
-│
-├── Public Safety
-│   ├── desbrava-rural   (PWA Offline-First p/ Patrulha Rural)
-│   ├── projeto-violeta  (Núcleo Aprova CHOA)
-│   └── SubsidioPMTO     (Calculadora Legislativa PMTO)
-│
-├── Bitcoin & Finance
-│   ├── BitcoinHome      (Carteira Web)
-│   ├── VolatusMonitor   (Cotações Fiat/Cripto)
-│   └── Bitcoin          (Gerador de Entropia)
-│
-├── Utilities
-│   ├── prompts          (Coleção de Prompts Validados)
-│   ├── matadata         (Visualizador de Metadados)
-│   └── img2pdf          (Conversor de Imagens)
-│
-└── AI & Experiments
-    ├── QTC-IN           (Laboratório OSINT)
-    ├── P8               (Projeto Seção do Pracinha)
-    └── Volatus-Media    (Drone Imaging & Computer Vision)
-
-```
+**Site:** [volatuslab.com](https://volatuslab.com)  
+**Instagram:** [@VolatusLab](https://instagram.com/VolatusLab) · [@leandromoreira.ai](https://instagram.com/leandromoreira.ai)
 
 ---
 
-## :: Core Ecosystem
+## Projetos desenvolvidos
 
-### Intelligence & Public Safety
+### Produtos, plataformas e sistemas
 
-Soluções de arquitetura tática voltadas para segurança pública, extração de dados e operação em ambientes restritos.
+- **[Promo Ceres e Rialma](https://promoceres.com.br/)** — vitrine digital de ofertas do comércio local de Ceres e Rialma. Lojistas publicam produtos com fotos, preços e validade; consumidores pesquisam ofertas e entram em contato diretamente com as lojas pelo WhatsApp.
 
-* **Mike Papa:** Motor de busca e análise de mandados com rotinas em workers, Supabase e Prisma.
-* **Desbrava Rural:** Aplicação móvel PWA desenhada com arquitetura *offline-first* para garantir operação em zonas de sombra de conectividade.
-* **DataJudAi & Wanted:** Exploração e visualização pública de mandados e dados judiciais via APIs.
-* **Aprova CHOA & Subsidio:** Ferramentas utilitárias para a PMTO, incluindo simulações de remuneração legislativa.
+- **[PrintOps3D](https://printops3d.volatuslab.com/)** — plataforma de gestão para operações de impressão 3D. Controla filamentos por lote de compra, calcula o custo real das peças e organiza impressoras, orçamentos, pedidos e clientes.
 
-### Bitcoin, Utilities & Media
+- **[Aprova-CHOA](https://aprovachoa.com/)** — plataforma multicursos para preparação de carreiras militares e de segurança pública. Seu programa CHOA reúne aulas, materiais de estudo, questões comentadas, simulados e acompanhamento de desempenho.
 
-Ferramentas descentralizadas, produtividade para desenvolvedores e mídia imersiva.
+- **[Volatus Events](https://events.volatuslab.com/)** — plataforma de inscrições e gestão de eventos esportivos, incluindo corrida de rua, ciclismo, MTB e trail. Integra pagamentos, controle de estoque e tamanho de kits, check-in e retirada de itens pelo celular.
 
-* **Volatus Media:** Vertente focada em *Drone Imaging, Computer Vision* e *Media*.
-* **Bitcoin & Finance:** Infraestrutura leve para acompanhamento do mercado (VolatusMonitor) e operações seguras (BitcoinHome e geradores de entropia).
-* **AI Prompts:** Coleção pública de prompts (`prompts`) operacionalizados e validados para integração com LLMs.
-* **Ferramentas:** Utilitários de uso rápido como `matadata` e `img2pdf`.
+- **[Convivus](https://convivus.volatuslab.com/)** — sistema de gestão de obras para construtoras. Centraliza gastos e comprovantes, empreitadas, medições com fotos, vendas, recebimentos, documentos e cronogramas, permitindo acompanhar separadamente o avanço físico e financeiro de cada obra.
+
+- **[Conveniência Moreira](https://convenienciamoreira.volatuslab.com/)** — catálogo digital do programa de fidelidade da loja. Apresenta produtos e prêmios, consulta por categoria e pontuação, simulador de pontos e opções de troca por produtos ou vale-compras.
+
+- **[P8 Nexus](https://p8.volatuslab.com/)** — plataforma operacional e financeira para servidores públicos. Reúne agenda e escalas, folha e tributos, eventos, horas extras, notas e ferramentas de apoio à rotina. É um produto independente, sem vínculo institucional com a Polícia Militar do Tocantins.
+
+### Sites, marcas e iniciativas
+
+- **[Produtos da Roça](https://produtosdaroca.volatuslab.com/)** — catálogo digital da Pimenta da Vovó, de Itaguaru/GO, com apresentação de molhos e cremes de pimenta produzidos em pequenos lotes e canal de pedidos pelo WhatsApp.
+
+- **[Central Security](https://centralsecurity.volatuslab.com/)** — site institucional e apresentação de soluções de segurança privada corporativa. Reúne segurança patrimonial, predial, condominial e executiva, gestão de acessos e cargas e monitoramento especializado.
+
+- **[Layane](https://layane.vercel.app/)** — site de apresentação de Layane Banti, com identidade visual, coleção, referências entre Mallorca e Brasil e acesso a canais sociais e agendamento privado.
+
+- **[Volatus Media](https://media.volatuslab.com/)** — frente de produção audiovisual e captação de imagens aéreas com drones, incluindo filmagens cinematográficas e FPV. O portfólio apresenta aplicações institucionais, táticas, eventos, agro e turismo.
+
+- **[Codex Society](https://codexsociety.volatuslab.com/)** — comunidade de engenharia voltada a preservar conhecimento e transformá-lo em software, infraestrutura, automação e inteligência artificial. **Leandro Moreira é membro fundador.**
+
+- **[VolatusLab](https://volatuslab.com/)** — site institucional e apresentação do ecossistema, dos serviços e dos projetos desenvolvidos.
+
+- **[Conversor Industrial — PDF](https://pdf.volatuslab.com/)** — ferramenta web de conversão de imagens para PDF, identificada publicamente como IMG2PDF Industrial Converter.
 
 ---
 
-## :: Stack Tecnológica
+## Projetos em desenvolvimento
 
-### Core & Backend
+- **[Desbrava Rural](https://desbrava-rural.vercel.app/)** — aplicação PWA *offline-first* voltada ao apoio da patrulha rural, planejada para funcionar em regiões com conectividade limitada.
 
-### Frontend & Mobile
+- **[Meu Cartaz](https://meucartaz.volatuslab.com/)** — produto em desenvolvimento relacionado à criação e apresentação de cartazes de ofertas. Os recursos específicos ainda não estão detalhados na página pública.
 
-### Dados & Infraestrutura
+- **[Vale Car](https://valecar.volatuslab.com/)** — plataforma de mobilidade em pré-lançamento no Vale do São Patrício. Prevê solicitação de corridas com preço informado antes da confirmação, acompanhamento da viagem, compartilhamento do trajeto e pagamento por Pix ou dinheiro.
 
-### Modelos & IA
+- **[QSJ+](https://qsjmais.vercel.app/)** — plataforma de gestão financeira pessoal com recursos de IA para importar documentos, analisar faturas, projetar despesas e visualizar informações financeiras em painéis.
 
 ---
+
+## Áreas de atuação
+
+- **Sistemas de gestão:** processos operacionais, estoque, pedidos, obras, escalas, controle de acesso e relatórios.
+- **Plataformas SaaS:** produtos digitais com acesso por organização, gestão de usuários e modelos de assinatura.
+- **Aplicativos e mobilidade:** experiências para passageiros, motoristas, equipes de campo e usuários de serviços.
+- **Educação digital:** cursos, materiais, questões, simulados e acompanhamento de desempenho.
+- **Comércio e fidelidade:** vitrines de ofertas, catálogos, programas de pontos e relacionamento com clientes.
+- **Finanças e pagamentos:** controles financeiros, cálculos, integrações de pagamento e acompanhamento de recebimentos.
+- **Automação e IA:** automação de processos, integração entre sistemas e aplicação de inteligência artificial.
+
+---
+
+<div align="center">
+
+**VolatusLab** · [Site oficial](https://volatuslab.com) · [Instagram](https://instagram.com/VolatusLab)
+
+[Leandro Moreira — Instagram](https://instagram.com/leandromoreira.ai)
+
+</div>
