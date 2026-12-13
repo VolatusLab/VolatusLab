@@ -165,9 +165,24 @@
   <path d="M8 17h.01" />
   <path d="M12 17h.01" />
   <path d="M16 17h.01" />
-</svg></span> Ceia de Natal · 2026</span>
+</svg></span> Ceia de Natal · 24 de dezembro de 2026</span>
     <h1>Natal da Família <em>Costa &amp; Ferreira</em></h1>
     <p class="hero-sub">Uma mesa farta, o abacaxi como fio condutor da noite e um branco italiano bem gelado para acompanhar. Este é o cardápio da nossa ceia.</p>
+    <p class="hero-sub" style="margin-top:1.1rem;display:flex;align-items:center;justify-content:center;gap:.55rem;color:var(--gold-2);font-weight:600;letter-spacing:.06em"><span class="icon"><svg aria-hidden="true" focusable="false"
+  class="lucide lucide-clock"
+  xmlns="http://www.w3.org/2000/svg"
+  width="1em"
+  height="1em"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <circle cx="12" cy="12" r="10" />
+  <path d="M12 6v6l4 2" />
+</svg></span> 24/12/2026 · Das 18h às 22h</p>
     <div class="hero-actions">
       <a class="btn btn-gold" href="#cardapio"><span class="icon"><svg aria-hidden="true" focusable="false"
   class="lucide lucide-utensils"
@@ -209,7 +224,7 @@
       <div class="unit"><b id="cd-m">–</b><span>minutos</span></div>
       <div class="unit"><b id="cd-s">–</b><span>segundos</span></div>
     </div>
-    <p class="count-label" id="count-label">para o Natal</p>
+    <p class="count-label" id="count-label">para a ceia começar</p>
   </div>
 </header>
 
@@ -826,14 +841,14 @@
   <rect x="6" y="14" width="12" height="8" rx="1" />
 </svg></span> Imprimir o cardápio</button>
     </div>
-    <p style="margin-top:1.6rem;font-size:.8rem">Natal 2026 · Imagens geradas por inteligência artificial · Ícones Lucide</p>
+    <p style="margin-top:1.6rem;font-size:.8rem">24/12/2026 · Das 18h às 22h · Imagens geradas por inteligência artificial · Ícones Lucide</p>
   </div>
 </footer>
 
 <script>
-  // Contagem regressiva para 25 de dezembro de 2026
+  // Contagem regressiva para a ceia: 24 de dezembro de 2026, às 18h
   (function(){
-    var target = new Date(2026, 11, 25, 0, 0, 0);
+    var target = new Date(2026, 11, 24, 18, 0, 0);
     var els = { d: document.getElementById('cd-d'), h: document.getElementById('cd-h'),
                 m: document.getElementById('cd-m'), s: document.getElementById('cd-s') };
     var label = document.getElementById('count-label');
@@ -842,7 +857,7 @@
       var diff = target - new Date();
       if (diff <= 0) {
         els.d.textContent = els.h.textContent = els.m.textContent = els.s.textContent = '00';
-        label.textContent = 'Feliz Natal';
+        label.textContent = 'A ceia começou. Feliz Natal';
         return;
       }
       var sec = Math.floor(diff / 1000);
